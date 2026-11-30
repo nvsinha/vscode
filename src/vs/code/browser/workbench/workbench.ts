@@ -655,7 +655,7 @@ class WorkspaceProvider implements IWorkspaceProvider {
 	const config: IWorkbenchConstructionOptions & { folderUri?: UriComponents; workspaceUri?: UriComponents; callbackRoute: string } = { ...JSON.parse(configElementAttribute), remoteAuthority: location.host }
 	/*
 	 * CDXC:GitHubAuthentication 2026-05-17-02:48:
-	 * Embedded code-server must keep GitHub OAuth sessions across ghostex restarts without persisting tokens in browser origin storage.
+	 * Embedded code-server must keep GitHub OAuth sessions across captain restarts without persisting tokens in browser origin storage.
 	 * Use a same-origin server-side secret-storage endpoint backed by the persistent --user-data-dir because the browser workbench otherwise falls back to in-memory storage when no embedder provider is supplied.
 	 * Clear stale browser-side secret payloads from the earlier localStorage-backed implementation so GitHub tokens are not retained in CEF origin storage.
 	 */

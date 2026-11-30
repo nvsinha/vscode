@@ -389,10 +389,10 @@ export class BrowserHostService extends Disposable implements IHostService {
 					if (options?.removeMode) {
 						/**
 						 * CDXC:OSIntegration 2026-05-27-11:26:
-						 * Ghostex Quick loose-file rows close through code-server's CLI
+						 * Captain Quick loose-file rows close through code-server's CLI
 						 * IPC channel using removeMode with file openables. Browser VS Code
 						 * already supported removeMode for workspace folders only; close
-						 * matching file editors here so Ghostex can remove one Quick row
+						 * matching file editors here so Captain can remove one Quick row
 						 * without leaving that file's tab open in the shared Code webview.
 						 */
 						const editors = coalesce(await pathsToEditors(fileOpenables, this.fileService, this.logService));

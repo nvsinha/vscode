@@ -91,7 +91,7 @@ else {
 		const pkg = globalThis._VSCODE_PACKAGE_JSON as { version?: string } | undefined;
 		/**
 		 * CDXC:EditorPanes 2026-05-16-06:51
-		 * Ghostex launches code-server in VS Code dev mode, where the web product
+		 * Captain launches code-server in VS Code dev mode, where the web product
 		 * configuration can reach this source fallback before build-time product
 		 * metadata is inserted. Prefer the checkout package version, but keep the
 		 * source fallback aligned with the current embedded VS Code checkout so

@@ -420,7 +420,7 @@ export class WebClientServer {
 			serverProductSegment: getServerProductSegment(this._productService),
 			/**
 			 * CDXC:EditorPanes 2026-05-16-06:51
-			 * Ghostex serves the VS Code dev workbench from source, so the browser
+			 * Captain serves the VS Code dev workbench from source, so the browser
 			 * can start with source fallback product metadata before build-time
 			 * constants exist. Send the server-resolved product version with the
 			 * web configuration so built-in extensions validate against the actual
